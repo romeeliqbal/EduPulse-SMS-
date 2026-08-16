@@ -1,0 +1,106 @@
+# EduPulse - Student Management System
+
+EduPulse is a modern Student Management System built with **React** and **Vite**. It provides an intuitive interface for managing students, courses, attendance, grades, and user settings. The project is designed with responsive layouts, accessibility, and a clean user experience in mind.
+
+## Features
+
+- Student Dashboard
+- Student Management
+- Course Management
+- Attendance Tracking
+- Grade Management
+- User Authentication
+- Profile & Settings
+- Responsive Design
+- Light/Dark Theme Support
+- Form Validation
+- Modern React Components
+- Fast Development with Vite
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- React Hooks
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── pages/
+├── assets/
+├── styles/
+├── App.jsx
+├── main.jsx
+```
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/romeeliqbal/SMS-react-.git
+```
+
+### Navigate to the project
+
+```bash
+cd edupulse
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in the terminal (usually `http://localhost:5173`) in your browser.
+
+## Available Scripts
+
+```bash
+npm run dev
+npm run build
+npm run preview
+npm run lint
+```
+
+## Future Improvements
+
+- Role-based authentication
+- Student profile images
+- Search and filtering
+- Notifications
+- Export reports (PDF/Excel)
+- Analytics Dashboard
+- Backend API Integration
+- Database Support
+
+## Contributing
+
+Contributions are welcome.
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Commit your changes using meaningful commit messages.
+4. Push your branch.
+5. Open a Pull Request.
+
+## Author
+
+**Romeel Iqbal**
+
+GitHub: https://github.com/romeeliqbal
+
+## License
+
+This project is licensed under the MIT License.
